@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Method</title>
+    <link rel="stylesheet" href="./Assets/css/payment.css">
+    <link rel="stylesheet" href="./fontawesome/css/all.min.css">
+</head>
+<body>
+
+<header class="sticky-header">
+    <img src="img/yes.png" alt="Logo">
+</header>
+
+<div class="payment-container">
+
+    <h2>Payment Method</h2>
+
+    <!-- BITCOIN PAYMENT -->
+    <div class="payment-box">
+        <h3>Bitcoin Payment <i class="fa-brands fa-bitcoin"></i></h3>
+
+        <p>Send Bitcoin to the wallet address below:</p>
+
+        <div class="btc-address">
+            <strong>1BHkNuTqtBJVALtnrtHUvx2RpVFGfmM7mJ</strong>
+        </div>
+
+        <label>Upload Screenshot After Payment:</label>
+        <input type="file" accept="image/*" class="input-file" onchange="previewImage(event, 'btcPreview')">
+
+        <img id="btcPreview" class="preview-img" style="display:none;">
+    </div>
+
+    <!-- GIFTCARD PAYMENT -->
+    <div class="payment-box">
+        <h3>Gift Card Payment</h3>
+
+        <p>Upload or take a picture of your GiftCard:</p>
+
+        <input type="file" accept="image/*" capture="camera" class="input-file" onchange="previewImage(event, 'giftPreview')">
+
+        <img id="giftPreview" class="preview-img" style="display:none;">
+    </div>
+
+    <button class="pay-btn">Make Payment</button>
+</div>
+
+<p class="contactus">
+    For more information or complaint, <a href="contact.html" class="contact-link">Contact Us</a>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+        © Yesbackpage Booking
+</footer>
+
+    <!-- custom js -->
+     <script src="./Assets/js/payment.js"></script>
+</body>
+</html>

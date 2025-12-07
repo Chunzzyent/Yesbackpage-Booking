@@ -1,0 +1,340 @@
+body {
+    margin: 0;
+    padding: 120px 0 0 0; /* Push the page down so the fixed header doesn't cover content */
+    font-family: Arial, sans-serif;
+    background: rgb(245, 250, 252);  /* Light background (you can change it) */
+    box-sizing: border-box;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+/* Responsive adjustments for body padding on smaller screens */
+@media (max-width: 768px) {
+    body {
+        padding-top: 100px; /* Reduce top padding for smaller headers */
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 80px; /* Further reduce for very small screens */
+    }
+}
+
+.sticky-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;              /* Make it span full width */
+    background: #cbdcf8;      /* Use your header background color */
+    padding: 15px 20px; /* Added horizontal padding for better spacing on small screens */
+    display: flex;
+    justify-content: center;  /* Center the logo */
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    z-index: 9999;
+    box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+/* Responsive adjustments for header padding */
+@media (max-width: 768px) {
+    .sticky-header {
+        padding: 10px 15px; /* Reduce padding on tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .sticky-header {
+        padding: 8px 10px; /* Further reduce on mobiles */
+    }
+}
+
+.sticky-header img {
+    width: 500px;
+    height: auto; /* Ensure aspect ratio is maintained */
+    max-width: 90vw; /* Limit to 90% of viewport width for responsiveness */
+    max-width: calc(100vw - 40px); /* Account for header padding, fallback for older browsers */
+}
+
+/* Further adjustments for logo on smaller screens */
+@media (max-width: 768px) {
+    .sticky-header img {
+        width: 400px; /* Smaller on tablets */
+        max-width: 80vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .sticky-header img {
+        width: 300px; /* Even smaller on mobiles */
+        max-width: 70vw;
+    }
+}
+
+.payment-container,
+.complaint-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 150px auto 150px; /* Top and bottom margins now equal at 150px */
+    padding: 50px;
+    background: #e8f1ff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Ensure padding is included */
+}
+
+/* Responsive adjustments for containers */
+@media (max-width: 768px) {
+    .payment-container,
+    .complaint-container {
+        margin: 120px auto 120px; /* Top and bottom margins now equal at 120px for tablets */
+        padding: 30px 20px; /* Reduce padding */
+        max-width: 90vw; /* Allow more width on tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-container,
+    .complaint-container {
+        margin: 100px auto 100px; /* Top and bottom margins now equal at 100px for mobiles */
+        padding: 20px 15px; /* Reduce padding more */
+        max-width: 95vw; /* Use more viewport width on mobiles */
+    }
+}
+
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.5rem; /* Use rem for scalability */
+}
+
+/* Responsive font size for h2 */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.25rem; /* Smaller on mobiles */
+        margin-bottom: 20px; /* Reduce margin */
+    }
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem; /* Use rem */
+}
+
+/* Responsive margin for labels */
+@media (max-width: 480px) {
+    label {
+        margin-top: 10px; /* Reduce margin on small screens */
+    }
+}
+
+.payment-box {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-sizing: border-box; /* Ensure padding is included */
+}
+
+/* Responsive padding for payment-box */
+@media (max-width: 480px) {
+    .payment-box {
+        padding: 10px; /* Reduce padding */
+        margin-bottom: 15px; /* Reduce margin */
+    }
+}
+
+.btc-address {
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+    text-align: center;
+    font-size: 15px;
+    word-wrap: break-word; /* Ensure long addresses wrap */
+    box-sizing: border-box; /* Ensure padding is included */
+}
+
+/* Responsive font size and padding for btc-address */
+@media (max-width: 480px) {
+    .btc-address {
+        padding: 8px; /* Reduce padding */
+        font-size: 14px; /* Smaller font */
+        margin: 8px 0; /* Reduce margin */
+    }
+}
+
+.input-file,
+.input-text,
+.input-textarea {
+    width: 100%; /* Changed to 100% for full responsiveness */
+    margin-top: 8px;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #cfcfcf;
+    border-radius: 6px;
+    box-sizing: border-box; /* Ensure padding and border are included in width */
+}
+
+/* Responsive adjustments for inputs */
+@media (max-width: 480px) {
+    .input-file,
+    .input-text,
+    .input-textarea {
+        padding: 8px; /* Reduce padding */
+        margin-bottom: 10px; /* Reduce margin */
+        font-size: 14px; /* Smaller font for better fit */
+    }
+}
+
+.input-textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Responsive height for textarea */
+@media (max-width: 480px) {
+    .input-textarea {
+        height: 100px; /* Reduce height on small screens */
+    }
+}
+
+.preview-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    margin-top: 10px;
+    border-radius: 8px;
+    display: none;
+    border: 1px solid #dadada;
+}
+
+/* Responsive max-height for preview image */
+@media (max-width: 480px) {
+    .preview-img {
+        max-height: 200px; /* Reduce height on small screens */
+    }
+}
+
+.pay-btn {
+    width: 100%;
+    padding: 12px;
+    background: #cbdcf8;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.8s ease;
+    box-sizing: border-box; /* Ensure padding is included */
+}
+
+.pay-btn:hover {
+    opacity: 0.9;
+    background: #a8c2ef;
+}
+
+/* Responsive font size for pay-btn */
+@media (max-width: 480px) {
+    .pay-btn {
+        padding: 10px; /* Reduce padding */
+        font-size: 14px; /* Smaller font */
+    }
+}
+
+.note {
+    margin-top: 10px;
+    font-style: italic;
+    text-align: center;
+    color: #444;
+    font-size: 1rem; /* Use rem */
+}
+
+/* Responsive font size for note */
+@media (max-width: 480px) {
+    .note {
+        font-size: 0.9rem; /* Smaller font */
+        margin-top: 8px; /* Reduce margin */
+    }
+}
+
+.note .mail {
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.submit-btn {
+    background: #cbdcf8;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+    width: 100%;
+    box-sizing: border-box; /* Ensure padding is included */
+}
+
+.submit-btn:hover {
+    background: #a8c2ef;
+}
+
+.contactus {
+    font-size: 14px;
+    margin-top: 10px;
+    color: black;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.contact-link {
+    color: #0d6efd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for submit-btn */
+@media (max-width: 480px) {
+    .submit-btn {
+        padding: 10px 20px; /* Reduce padding */
+        font-size: 14px; /* Smaller font */
+    }
+}
+
+.footer {
+    background: #001f4d;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    padding: 30px;
+    margin-top: 30px;
+    box-sizing: border-box; /* Ensure padding is included */
+    width: 100%; /* Ensure full width */
+}
+
+/* Responsive padding for footer */
+@media (max-width: 768px) {
+    .footer {
+        padding: 20px; /* Reduce padding on tablets */
+        margin-top: 20px; /* Reduce margin */
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 15px; /* Further reduce on mobiles */
+        margin-top: 15px; /* Reduce margin */
+        font-size: 14px; /* Smaller font */
+    }
+}

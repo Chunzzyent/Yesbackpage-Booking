@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yesbackpage Booking</title>
+    <link rel="stylesheet" href="./Assets/css/index.css">
+    <link rel="stylesheet" href="./fontawesome/css/all.min.css">
+</head>
+<body>
+<header class="sticky-header">
+    <img src="img/yes.png" alt="Logo">
+</header>
+    
+    <div class="container">
+        <h1 class="wel">Welcome to <br> Yesbackpage Booking</h1>
+        <p>This website is to help prevent our clients from getting scammed.</p>
+
+        <h2>Client Information</h2>
+
+        <form action="booking-confirmation.html" method="GET">
+
+            <label for="client-name">Name:</label>
+            <input type="text" id="client-name" name="client-name" required>
+
+            <label for="client-phone">Phone No / Email Address:</label>
+            <input type="text" id="client-phone" name="client-phone" required>
+
+            <label for="zip">Zip Code:</label>
+            <input type="text" id="zip" name="zip" required>
+
+            <label for="service-type">Service Type:</label>
+            <select id="service-type" name="service-type" required>
+                <option value="incall">Incall</option>
+                <option value="outcall">Outcall</option>
+            </select>
+
+            <label for="hours">What's The Duration?:</label>
+            <select id="hours" name="hours" required>
+                <option value="30min">30 mins - $150</option>
+                <option value="1hr">1 hr - $250</option>
+                <option value="2hr">2 hrs - $350</option>
+                <option value="3hr">3 hrs - $450</option>
+                <option value="overnight">Overnight - $600</option>
+            </select>
+
+            <h3>Escort Information</h3>
+
+            <label for="escort-name">Escort Name:</label>
+            <input type="text" id="escort-name" name="escort-name" required>
+
+            <label for="booking-number">Booking Number:</label>
+            <input type="text" id="booking-number" name="booking-number" required>
+
+            <button type="submit">Next <i class="fa-solid fa-angles-right"></i> </button>
+        </form>
+    </div>
+
+    <div class="loader-overlay">
+        <div class="loader"></div>
+    </div>
+
+
+    <p class="contactus">
+    For more information or complaint, <a href="contact.html" class="contact-link">Contact Us</a> <br>
+    <a href="payment.html">Payment Method</a>
+    </p>
+
+
+    <footer class="footer">
+        © Yesbackpage Booking
+    </footer>
+
+
+
+
+
+
+
+
+
+
+<!-- custom js -->
+ <script src="./Assets/js/index.js"></script>
+
+</body>
+</html>
